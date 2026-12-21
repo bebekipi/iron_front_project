@@ -47,7 +47,7 @@ title_font = pygame.font.Font(None, 150)
 butt_font = pygame.font.Font(None, 50)
 
 start_rect = butt_img.get_rect(center=(wi // 2, 400))
-quit_rect = butt_img.get_rect(center=(wi // 2, 900))
+quit_rect = butt_img.get_rect(center=(wi // 2, 520))
 
 game_state ="menu"
 
@@ -64,6 +64,9 @@ def draw_butt(rect, text):
 running = True
 while running:
     for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
         if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
             if game_state == "menu":
                 if start_rect.collidepoint(event.pos):
