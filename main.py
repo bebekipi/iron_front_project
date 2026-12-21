@@ -46,8 +46,8 @@ butt_img = pygame.transform.smoothscale(butt_img, (320,90))
 title_font = pygame.font.Font(None, 150)
 butt_font = pygame.font.Font(None, 50)
 
-start_rect = butt_img.get_rect(center=(wi // 2, 400))
-quit_rect = butt_img.get_rect(center=(wi // 2, 520))
+start_rect = butt_img.get_rect(center=(wi // 2, 500))
+quit_rect = butt_img.get_rect(center=(wi // 2, 640))
 
 game_state ="menu"
 
