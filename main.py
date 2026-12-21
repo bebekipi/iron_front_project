@@ -37,3 +37,31 @@ enemy_ak = load_sprite("assets/img/e_ak.png")
 enemy_m60 = load_sprite("assets/img/e_m60.png")
 enemy_rpg = load_sprite("assets/img/e_rpg.png")
 enemy_tank = load_sprite("assets/img/e_tank.png")
+
+#---- mainloop----#
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
+    #menempatkan bg dibawah base
+    screen.blit(bg_lvl1, (0,0))
+    screen.blit(base_lvl1, (0,0))
+
+    players = [player_ak, player_m60, player_rpg, player_tank]
+    enemies = [enemy_ak, enemy_m60, enemy_rpg, enemy_tank]
+
+    x = 350
+    for sprite in players:
+        screen.blit(sprite, (x,250))
+        x += 150
+
+    x = 350
+    for sprite in enemies:
+        screen.blit(sprite, (x, 450))
+        x += 150
+
+    pygame.display.flip()
+    clock.tick(FPS)
+pygame.quit
